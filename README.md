@@ -16,7 +16,27 @@
 </a>
 
 </div>
-<br><br>
+
+---
+
+## Coursework & Labs
+
+A curated collection of homework assignments, lab exercises, and technical experiments completed at **Kennesaw State University**.
+
+### Structure
+```text
+├── assets/          # Custom SVGs, diagrams, and media
+├── labs/            # Weekly lab exercises
+├── homework/        # Graded assignments & problem sets
+└── notes/           # Study notes & quick references
+```
+
+### Focus Areas
+- Programming fundamentals & data structures
+- Systems & command-line tooling
+- AI / LLM experiments & scripts
+
+<br>
 
 <div align="center">
   <img
